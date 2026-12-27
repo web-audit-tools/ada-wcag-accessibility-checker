@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://web-audit-tools.github.io/ada-wcag-accessibility-checker/sitemap.xml

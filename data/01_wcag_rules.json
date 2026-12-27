@@ -1,0 +1,442 @@
+[
+  {
+    "criterion_code": "1.1.1",
+    "criterion_name": "Non-text Content",
+    "level": "A",
+    "principle": "Perceivable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Provide meaningful alt text for images, icons, and graphics"
+  },
+  {
+    "criterion_code": "1.2.1",
+    "criterion_name": "Audio-only and Video-only",
+    "level": "A",
+    "principle": "Perceivable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Supply text transcript or audio track for prerecorded media"
+  },
+  {
+    "criterion_code": "1.2.2",
+    "criterion_name": "Captions (Prerecorded)",
+    "level": "A",
+    "principle": "Perceivable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Add synchronized captions to prerecorded videos"
+  },
+  {
+    "criterion_code": "1.2.3",
+    "criterion_name": "Audio Description or Media Alternative",
+    "level": "A",
+    "principle": "Perceivable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Describe key visual events in video content"
+  },
+  {
+    "criterion_code": "1.2.4",
+    "criterion_name": "Captions (Live)",
+    "level": "AA",
+    "principle": "Perceivable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Provide real-time captions for live streams"
+  },
+  {
+    "criterion_code": "1.2.5",
+    "criterion_name": "Audio Description (Prerecorded)",
+    "level": "AA",
+    "principle": "Perceivable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Narrate essential visual details in prerecorded video"
+  },
+  {
+    "criterion_code": "1.3.1",
+    "criterion_name": "Info and Relationships",
+    "level": "A",
+    "principle": "Perceivable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Use semantic HTML headings, lists, labels, and tables"
+  },
+  {
+    "criterion_code": "1.3.2",
+    "criterion_name": "Meaningful Sequence",
+    "level": "A",
+    "principle": "Perceivable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Ensure DOM reading order matches visual layout"
+  },
+  {
+    "criterion_code": "1.3.3",
+    "criterion_name": "Sensory Characteristics",
+    "level": "A",
+    "principle": "Perceivable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Avoid instructions relying solely on shape, color, or location"
+  },
+  {
+    "criterion_code": "1.3.4",
+    "criterion_name": "Orientation",
+    "level": "AA",
+    "principle": "Perceivable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Support both portrait and landscape viewports"
+  },
+  {
+    "criterion_code": "1.3.5",
+    "criterion_name": "Identify Input Purpose",
+    "level": "AA",
+    "principle": "Perceivable",
+    "auto_checkable": "Auto",
+    "plain_english_summary": "Add autocomplete attributes to common personal data inputs"
+  },
+  {
+    "criterion_code": "1.4.1",
+    "criterion_name": "Use of Color",
+    "level": "A",
+    "principle": "Perceivable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Do not convey errors or links using color alone"
+  },
+  {
+    "criterion_code": "1.4.2",
+    "criterion_name": "Audio Control",
+    "level": "A",
+    "principle": "Perceivable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Let users pause or mute auto-playing audio >3 seconds"
+  },
+  {
+    "criterion_code": "1.4.3",
+    "criterion_name": "Contrast (Minimum)",
+    "level": "AA",
+    "principle": "Perceivable",
+    "auto_checkable": "Auto",
+    "plain_english_summary": "Ensure >= 4.5:1 text contrast (3:1 for large text)"
+  },
+  {
+    "criterion_code": "1.4.4",
+    "criterion_name": "Resize Text",
+    "level": "AA",
+    "principle": "Perceivable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Allow 200% zoom without losing content or function"
+  },
+  {
+    "criterion_code": "1.4.5",
+    "criterion_name": "Images of Text",
+    "level": "AA",
+    "principle": "Perceivable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Use real HTML text instead of baked-in text images"
+  },
+  {
+    "criterion_code": "1.4.10",
+    "criterion_name": "Reflow",
+    "level": "AA",
+    "principle": "Perceivable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Avoid horizontal scrolling at 320px CSS width"
+  },
+  {
+    "criterion_code": "1.4.11",
+    "criterion_name": "Non-text Contrast",
+    "level": "AA",
+    "principle": "Perceivable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Maintain >= 3:1 contrast for UI borders, icons, and focus rings"
+  },
+  {
+    "criterion_code": "1.4.12",
+    "criterion_name": "Text Spacing",
+    "level": "AA",
+    "principle": "Perceivable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Prevent clipping when users increase line/letter spacing"
+  },
+  {
+    "criterion_code": "1.4.13",
+    "criterion_name": "Content on Hover or Focus",
+    "level": "AA",
+    "principle": "Perceivable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Tooltips must be dismissible, hoverable, and persistent"
+  },
+  {
+    "criterion_code": "2.1.1",
+    "criterion_name": "Keyboard",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Every interactive control must work with keyboard alone"
+  },
+  {
+    "criterion_code": "2.1.2",
+    "criterion_name": "No Keyboard Trap",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Users must be able to tab out of modals and widgets"
+  },
+  {
+    "criterion_code": "2.1.4",
+    "criterion_name": "Character Key Shortcuts",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Allow remapping or disabling single-key shortcuts"
+  },
+  {
+    "criterion_code": "2.2.1",
+    "criterion_name": "Timing Adjustable",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Let users extend or turn off session timeouts"
+  },
+  {
+    "criterion_code": "2.2.2",
+    "criterion_name": "Pause, Stop, Hide",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Provide pause controls for carousels and animations"
+  },
+  {
+    "criterion_code": "2.3.1",
+    "criterion_name": "Three Flashes or Below Threshold",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Never flash more than 3 times per second"
+  },
+  {
+    "criterion_code": "2.4.1",
+    "criterion_name": "Bypass Blocks",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Auto",
+    "plain_english_summary": "Include a 'Skip to main content' link at top of page"
+  },
+  {
+    "criterion_code": "2.4.2",
+    "criterion_name": "Page Titled",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Auto",
+    "plain_english_summary": "Give every page a unique descriptive <title>"
+  },
+  {
+    "criterion_code": "2.4.3",
+    "criterion_name": "Focus Order",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Ensure Tab moves logically through controls"
+  },
+  {
+    "criterion_code": "2.4.4",
+    "criterion_name": "Link Purpose (In Context)",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Replace generic 'Click here' with descriptive anchor text"
+  },
+  {
+    "criterion_code": "2.4.5",
+    "criterion_name": "Multiple Ways",
+    "level": "AA",
+    "principle": "Operable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Provide search, nav menu, or sitemap to reach pages"
+  },
+  {
+    "criterion_code": "2.4.6",
+    "criterion_name": "Headings and Labels",
+    "level": "AA",
+    "principle": "Operable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Use clear, accurate headings and form labels"
+  },
+  {
+    "criterion_code": "2.4.7",
+    "criterion_name": "Focus Visible",
+    "level": "AA",
+    "principle": "Operable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Show a clear visible focus ring on interactive elements"
+  },
+  {
+    "criterion_code": "2.4.11",
+    "criterion_name": "Focus Not Obscured (Minimum)",
+    "level": "AA",
+    "principle": "Operable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Sticky headers/banners must not completely hide focused item"
+  },
+  {
+    "criterion_code": "2.5.1",
+    "criterion_name": "Pointer Gestures",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Offer single-pointer alternative to drag/pinch gestures"
+  },
+  {
+    "criterion_code": "2.5.2",
+    "criterion_name": "Pointer Cancellation",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Fire click actions on pointer-up, not pointer-down"
+  },
+  {
+    "criterion_code": "2.5.3",
+    "criterion_name": "Label in Name",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Auto",
+    "plain_english_summary": "Accessible name must include visible button text"
+  },
+  {
+    "criterion_code": "2.5.4",
+    "criterion_name": "Motion Actuation",
+    "level": "A",
+    "principle": "Operable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Provide UI alternatives to shake/tilt device actions"
+  },
+  {
+    "criterion_code": "2.5.7",
+    "criterion_name": "Dragging Movements",
+    "level": "AA",
+    "principle": "Operable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Add click alternatives for sliders and drag-and-drop"
+  },
+  {
+    "criterion_code": "2.5.8",
+    "criterion_name": "Target Size (Minimum)",
+    "level": "AA",
+    "principle": "Operable",
+    "auto_checkable": "Auto",
+    "plain_english_summary": "Keep touch/click targets at least 24x24 CSS px"
+  },
+  {
+    "criterion_code": "3.1.1",
+    "criterion_name": "Language of Page",
+    "level": "A",
+    "principle": "Understandable",
+    "auto_checkable": "Auto",
+    "plain_english_summary": "Set valid lang attribute on the <html> element"
+  },
+  {
+    "criterion_code": "3.1.2",
+    "criterion_name": "Language of Parts",
+    "level": "AA",
+    "principle": "Understandable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Mark foreign-language quotes with inline lang attributes"
+  },
+  {
+    "criterion_code": "3.2.1",
+    "criterion_name": "On Focus",
+    "level": "A",
+    "principle": "Understandable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Focusing an input must not unexpectedly submit or navigate"
+  },
+  {
+    "criterion_code": "3.2.2",
+    "criterion_name": "On Input",
+    "level": "A",
+    "principle": "Understandable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Changing a select/checkbox must not redirect unexpectedly"
+  },
+  {
+    "criterion_code": "3.2.3",
+    "criterion_name": "Consistent Navigation",
+    "level": "AA",
+    "principle": "Understandable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Keep header/nav order consistent across pages"
+  },
+  {
+    "criterion_code": "3.2.4",
+    "criterion_name": "Consistent Identification",
+    "level": "AA",
+    "principle": "Understandable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Label identical icons and controls consistently"
+  },
+  {
+    "criterion_code": "3.2.6",
+    "criterion_name": "Consistent Help",
+    "level": "A",
+    "principle": "Understandable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Place contact/help links in a consistent spot"
+  },
+  {
+    "criterion_code": "3.3.1",
+    "criterion_name": "Error Identification",
+    "level": "A",
+    "principle": "Understandable",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Describe form validation errors clearly in text"
+  },
+  {
+    "criterion_code": "3.3.2",
+    "criterion_name": "Labels or Instructions",
+    "level": "A",
+    "principle": "Understandable",
+    "auto_checkable": "Auto",
+    "plain_english_summary": "Associate visible <label> with every form field"
+  },
+  {
+    "criterion_code": "3.3.3",
+    "criterion_name": "Error Suggestion",
+    "level": "AA",
+    "principle": "Understandable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Explain how to fix invalid form inputs"
+  },
+  {
+    "criterion_code": "3.3.4",
+    "criterion_name": "Error Prevention (Legal, Financial)",
+    "level": "AA",
+    "principle": "Understandable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Allow review/undo before final legal or payment submit"
+  },
+  {
+    "criterion_code": "3.3.7",
+    "criterion_name": "Redundant Entry",
+    "level": "A",
+    "principle": "Understandable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Do not ask users to retype data already provided"
+  },
+  {
+    "criterion_code": "3.3.8",
+    "criterion_name": "Accessible Authentication (Minimum)",
+    "level": "AA",
+    "principle": "Understandable",
+    "auto_checkable": "Manual",
+    "plain_english_summary": "Avoid cognitive puzzles/blocked paste in login flows"
+  },
+  {
+    "criterion_code": "4.1.2",
+    "criterion_name": "Name, Role, Value",
+    "level": "A",
+    "principle": "Robust",
+    "auto_checkable": "Auto",
+    "plain_english_summary": "Ensure custom ARIA widgets expose valid roles & states"
+  },
+  {
+    "criterion_code": "4.1.3",
+    "criterion_name": "Status Messages",
+    "level": "AA",
+    "principle": "Robust",
+    "auto_checkable": "Partial",
+    "plain_english_summary": "Announce toast/cart updates via aria-live regions"
+  }
+]

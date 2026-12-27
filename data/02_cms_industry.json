@@ -1,0 +1,242 @@
+[
+  {
+    "cms": "Shopify",
+    "industry": "Ecommerce",
+    "top_issues": "Missing alt text, low-contrast sale badges, inaccessible checkout traps"
+  },
+  {
+    "cms": "Shopify",
+    "industry": "Healthcare Clinic",
+    "top_issues": "ADA Title II/III & HHS Section 504 patient intake form rules"
+  },
+  {
+    "cms": "Shopify",
+    "industry": "Dental Practice",
+    "top_issues": "Booking widget keyboard access & color contrast"
+  },
+  {
+    "cms": "Shopify",
+    "industry": "Hotels & Hospitality",
+    "top_issues": "Room reservation calendar focus states & ADA accessibility info"
+  },
+  {
+    "cms": "Shopify",
+    "industry": "Restaurants",
+    "top_issues": "Inaccessible PDF menus & contrast on hero banners"
+  },
+  {
+    "cms": "Shopify",
+    "industry": "Law Firms",
+    "top_issues": "Contact form labels, heading hierarchy & high lawsuit visibility"
+  },
+  {
+    "cms": "Shopify",
+    "industry": "Real Estate",
+    "top_issues": "Interactive map/filter accessibility & listing image alt text"
+  },
+  {
+    "cms": "Shopify",
+    "industry": "SaaS",
+    "top_issues": "Custom React dropdowns, aria-live toasts & EAA 2025 readiness"
+  },
+  {
+    "cms": "WordPress",
+    "industry": "Ecommerce",
+    "top_issues": "Missing alt text, low-contrast sale badges, inaccessible checkout traps"
+  },
+  {
+    "cms": "WordPress",
+    "industry": "Healthcare Clinic",
+    "top_issues": "ADA Title II/III & HHS Section 504 patient intake form rules"
+  },
+  {
+    "cms": "WordPress",
+    "industry": "Dental Practice",
+    "top_issues": "Booking widget keyboard access & color contrast"
+  },
+  {
+    "cms": "WordPress",
+    "industry": "Hotels & Hospitality",
+    "top_issues": "Room reservation calendar focus states & ADA accessibility info"
+  },
+  {
+    "cms": "WordPress",
+    "industry": "Restaurants",
+    "top_issues": "Inaccessible PDF menus & contrast on hero banners"
+  },
+  {
+    "cms": "WordPress",
+    "industry": "Law Firms",
+    "top_issues": "Contact form labels, heading hierarchy & high lawsuit visibility"
+  },
+  {
+    "cms": "WordPress",
+    "industry": "Real Estate",
+    "top_issues": "Interactive map/filter accessibility & listing image alt text"
+  },
+  {
+    "cms": "WordPress",
+    "industry": "SaaS",
+    "top_issues": "Custom React dropdowns, aria-live toasts & EAA 2025 readiness"
+  },
+  {
+    "cms": "Webflow",
+    "industry": "Ecommerce",
+    "top_issues": "Missing alt text, low-contrast sale badges, inaccessible checkout traps"
+  },
+  {
+    "cms": "Webflow",
+    "industry": "Healthcare Clinic",
+    "top_issues": "ADA Title II/III & HHS Section 504 patient intake form rules"
+  },
+  {
+    "cms": "Webflow",
+    "industry": "Dental Practice",
+    "top_issues": "Booking widget keyboard access & color contrast"
+  },
+  {
+    "cms": "Webflow",
+    "industry": "Hotels & Hospitality",
+    "top_issues": "Room reservation calendar focus states & ADA accessibility info"
+  },
+  {
+    "cms": "Webflow",
+    "industry": "Restaurants",
+    "top_issues": "Inaccessible PDF menus & contrast on hero banners"
+  },
+  {
+    "cms": "Webflow",
+    "industry": "Law Firms",
+    "top_issues": "Contact form labels, heading hierarchy & high lawsuit visibility"
+  },
+  {
+    "cms": "Webflow",
+    "industry": "Real Estate",
+    "top_issues": "Interactive map/filter accessibility & listing image alt text"
+  },
+  {
+    "cms": "Webflow",
+    "industry": "SaaS",
+    "top_issues": "Custom React dropdowns, aria-live toasts & EAA 2025 readiness"
+  },
+  {
+    "cms": "Wix",
+    "industry": "Ecommerce",
+    "top_issues": "Missing alt text, low-contrast sale badges, inaccessible checkout traps"
+  },
+  {
+    "cms": "Wix",
+    "industry": "Healthcare Clinic",
+    "top_issues": "ADA Title II/III & HHS Section 504 patient intake form rules"
+  },
+  {
+    "cms": "Wix",
+    "industry": "Dental Practice",
+    "top_issues": "Booking widget keyboard access & color contrast"
+  },
+  {
+    "cms": "Wix",
+    "industry": "Hotels & Hospitality",
+    "top_issues": "Room reservation calendar focus states & ADA accessibility info"
+  },
+  {
+    "cms": "Wix",
+    "industry": "Restaurants",
+    "top_issues": "Inaccessible PDF menus & contrast on hero banners"
+  },
+  {
+    "cms": "Wix",
+    "industry": "Law Firms",
+    "top_issues": "Contact form labels, heading hierarchy & high lawsuit visibility"
+  },
+  {
+    "cms": "Wix",
+    "industry": "Real Estate",
+    "top_issues": "Interactive map/filter accessibility & listing image alt text"
+  },
+  {
+    "cms": "Wix",
+    "industry": "SaaS",
+    "top_issues": "Custom React dropdowns, aria-live toasts & EAA 2025 readiness"
+  },
+  {
+    "cms": "Squarespace",
+    "industry": "Ecommerce",
+    "top_issues": "Missing alt text, low-contrast sale badges, inaccessible checkout traps"
+  },
+  {
+    "cms": "Squarespace",
+    "industry": "Healthcare Clinic",
+    "top_issues": "ADA Title II/III & HHS Section 504 patient intake form rules"
+  },
+  {
+    "cms": "Squarespace",
+    "industry": "Dental Practice",
+    "top_issues": "Booking widget keyboard access & color contrast"
+  },
+  {
+    "cms": "Squarespace",
+    "industry": "Hotels & Hospitality",
+    "top_issues": "Room reservation calendar focus states & ADA accessibility info"
+  },
+  {
+    "cms": "Squarespace",
+    "industry": "Restaurants",
+    "top_issues": "Inaccessible PDF menus & contrast on hero banners"
+  },
+  {
+    "cms": "Squarespace",
+    "industry": "Law Firms",
+    "top_issues": "Contact form labels, heading hierarchy & high lawsuit visibility"
+  },
+  {
+    "cms": "Squarespace",
+    "industry": "Real Estate",
+    "top_issues": "Interactive map/filter accessibility & listing image alt text"
+  },
+  {
+    "cms": "Squarespace",
+    "industry": "SaaS",
+    "top_issues": "Custom React dropdowns, aria-live toasts & EAA 2025 readiness"
+  },
+  {
+    "cms": "Next.js",
+    "industry": "Ecommerce",
+    "top_issues": "Missing alt text, low-contrast sale badges, inaccessible checkout traps"
+  },
+  {
+    "cms": "Next.js",
+    "industry": "Healthcare Clinic",
+    "top_issues": "ADA Title II/III & HHS Section 504 patient intake form rules"
+  },
+  {
+    "cms": "Next.js",
+    "industry": "Dental Practice",
+    "top_issues": "Booking widget keyboard access & color contrast"
+  },
+  {
+    "cms": "Next.js",
+    "industry": "Hotels & Hospitality",
+    "top_issues": "Room reservation calendar focus states & ADA accessibility info"
+  },
+  {
+    "cms": "Next.js",
+    "industry": "Restaurants",
+    "top_issues": "Inaccessible PDF menus & contrast on hero banners"
+  },
+  {
+    "cms": "Next.js",
+    "industry": "Law Firms",
+    "top_issues": "Contact form labels, heading hierarchy & high lawsuit visibility"
+  },
+  {
+    "cms": "Next.js",
+    "industry": "Real Estate",
+    "top_issues": "Interactive map/filter accessibility & listing image alt text"
+  },
+  {
+    "cms": "Next.js",
+    "industry": "SaaS",
+    "top_issues": "Custom React dropdowns, aria-live toasts & EAA 2025 readiness"
+  }
+]
