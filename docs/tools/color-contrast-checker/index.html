@@ -11,9 +11,9 @@
   <meta property="og:title" content="Free Color Contrast Checker (WCAG 2.2 AA/AAA)" />
   <meta property="og:description" content="Check foreground/background contrast ratios for normal text, large text, and UI components." />
   <meta property="og:url" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/tools/color-contrast-checker/" />
-  <meta property="og:image" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/assets/icon-128.png" />
+  <meta property="og:image" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/assets/icon-128.png" />
+  <meta name="twitter:image" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/assets/screenshots/screenshot-1.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
@@ -69,10 +69,13 @@
             <div class="slab-sub">Free Chrome Web Store extension</div>
           </div>
         </div>
-        <div class="slab-preview" data-slot="hero" data-kind="product" data-alt="Accessibility Checker screenshot in Chrome">
+        <div class="slab-preview">
           <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Tool</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
+        </div>
+        <div class="slab-media">
+          <img src="../../assets/screenshots/screenshot-1.png" alt="Accessibility Checker running in Chrome" width="1280" height="800" fetchpriority="high" />
         </div>
         <p class="slab-caption">Free Chrome Web Store extension.</p>
       </aside>
@@ -134,15 +137,5 @@
     </nav>
   </div>
 </footer>
-<script>
-window.hallmarkSlots = function(map) {
-  Object.keys(map || {}).forEach(function(k) {
-    var el = document.querySelector('[data-slot="' + k + '"]');
-    if (!el) return;
-    var img = el.querySelector('img');
-    if (img) { img.src = map[k]; }
-  });
-};
-</script>
 </body>
 </html>
