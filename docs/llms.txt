@@ -1,4 +1,4 @@
-# Visual WCAG 2.2, ADA & EAA 2025 Accessibility
+# WCAG 2.2, ADA, and EAA accessibility checker
 
 > Audit any live webpage visually for WCAG 2.1/2.2 AA, ADA Title II/III, and European EAA 2025 errors right inside Chrome.
 
