@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Alt Text Guide for WCAG 1.1.1 Compliance</title>
-  <meta name="description" content="Rules for informative, decorative, and complex ecommerce product images." />
+  <meta name="description" content="How to find and write clear, concise alt text for informative images while marking purely decorative graphics with empty alt attributes." />
   <link rel="canonical" href="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/guides/fix-missing-alt-text/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Alt Text Guide for WCAG 1.1.1 Compliance" />
-  <meta property="og:description" content="Rules for informative, decorative, and complex ecommerce product images." />
+  <meta property="og:description" content="How to find and write clear, concise alt text for informative images while marking purely decorative graphics with empty alt attributes." />
   <meta property="og:url" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/guides/fix-missing-alt-text/" />
   <meta property="og:image" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Accessibility Checker: WCAG & ADA","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://web-audit-tools.github.io/ada-wcag-accessibility-checker/","installUrl":"https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje","downloadUrl":"https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Instant visual WCAG 2.1/2.2 AA, ADA & EAA 2025 accessibility audits in Chrome","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"5"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Should decorative images have alt text?","acceptedAnswer":{"@type":"Answer","text":"No. Use an empty alt attribute (alt=\"\") so screen readers skip purely decorative graphics cleanly."}},{"@type":"Question","name":"What happens if the alt attribute is omitted completely?","acceptedAnswer":{"@type":"Answer","text":"Screen readers may announce the raw image URL or filename, creating confusing noise."}},{"@type":"Question","name":"Does good alt text help SEO?","acceptedAnswer":{"@type":"Answer","text":"Yes. Accurate descriptions give search engines context for image indexing."}},{"@type":"Question","name":"Can ADA/WCAG Checker find missing alt attributes?","acceptedAnswer":{"@type":"Answer","text":"Yes. Highlights missing alt attributes visually right on the open tab."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Does it work on Shopify and WordPress?","acceptedAnswer":{"@type":"Answer","text":"Yes. Works on any CMS or static webpage."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>How to Write WCAG-Compliant Alt Text (With Examples)</h1>
-        <p class="lead">Rules for informative, decorative, and complex ecommerce product images.</p>
+        <p class="lead">How to find and write clear, concise alt text for informative images while marking purely decorative graphics with empty alt attributes.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=web-audit-tools__ada-wcag-accessibility-checker&amp;utm_content=guides-fix-missing-alt-text" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (5)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,39 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for Accessibility Checker in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>Describe purpose, not filler</h3><p>Write what a blind user needs to know, for example &#x27;Red canvas running shoes, side view&#x27; rather than &#x27;image123.jpg&#x27;.</p></div>
+      <div class="well"><h3>Decorative images use alt=&quot;&quot;</h3><p>Leave alt empty (not omitted!) on background flourishes and divider icons so screen readers skip them cleanly.</p></div>
+      <div class="well"><h3>Linked images need action text</h3><p>When an image is the only content inside a link or button, alt text should describe the destination or action.</p></div>
+      <div class="well"><h3>Avoid keyword stuffing</h3><p>Clear natural descriptions help both accessibility and image SEO.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>Alt-text quick audit checklist</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>Flag every &lt;img&gt; missing an alt attribute completely.</li>
+          <li>Replace filename strings like IMG_0492.png with clear descriptions.</li>
+          <li>Set alt=&quot;&quot; on purely decorative spacers or background shapes.</li>
+          <li>Check icon-only buttons for matching aria-label text.</li>
+          <li>Keep informative alt text concise (typically under 125 characters).</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install Accessibility Checker</h3><p>Add Accessibility Checker: WCAG &amp; ADA free from the <a href="https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=web-audit-tools__ada-wcag-accessibility-checker&amp;utm_content=guides-fix-missing-alt-text" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Run visual WCAG 2.1/2.2 AA, ADA, and EAA 2025 accessibility audits on any webpage in Chrome. Covers 55 WCAG success criteria, 48 CMS-by-industry checklists, HTML fixes, and a Python luminance contrast calculator.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Should decorative images have alt text?</h3><p>No. Use an empty alt attribute (alt=&quot;&quot;) so screen readers skip purely decorative graphics cleanly.</p></div>
+      <div class="faq-item"><h3>What happens if the alt attribute is omitted completely?</h3><p>Screen readers may announce the raw image URL or filename, creating confusing noise.</p></div>
+      <div class="faq-item"><h3>Does good alt text help SEO?</h3><p>Yes. Accurate descriptions give search engines context for image indexing.</p></div>
+      <div class="faq-item"><h3>Can ADA/WCAG Checker find missing alt attributes?</h3><p>Yes. Highlights missing alt attributes visually right on the open tab.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Does it work on Shopify and WordPress?</h3><p>Yes. Works on any CMS or static webpage.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../wcag-rules/1-1-1-non-text-content/"><span class="dir-name">WCAG 1.1.1 Non-text Content</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../wcag-rules/1-2-1-audio-only-and-video-only/"><span class="dir-name">WCAG 1.2.1 Audio-only and Video-only</span><span class="dir-meta"></span></a>

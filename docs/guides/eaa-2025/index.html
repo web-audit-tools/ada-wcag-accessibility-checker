@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>EAA 2025 Compliance Checklist for Websites &amp; Apps</title>
-  <meta name="description" content="Who must comply with EN 301 549 / WCAG 2.1 AA, enforcement risks, and fast audit steps." />
+  <meta name="description" content="Practical WCAG 2.2 AA checklist for EU e-commerce, SaaS, banking, and consumer websites aligning with the European Accessibility Act (EAA 2025)." />
   <link rel="canonical" href="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/guides/eaa-2025/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="EAA 2025 Compliance Checklist for Websites &amp; Apps" />
-  <meta property="og:description" content="Who must comply with EN 301 549 / WCAG 2.1 AA, enforcement risks, and fast audit steps." />
+  <meta property="og:description" content="Practical WCAG 2.2 AA checklist for EU e-commerce, SaaS, banking, and consumer websites aligning with the European Accessibility Act (EAA 2025)." />
   <meta property="og:url" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/guides/eaa-2025/" />
   <meta property="og:image" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Accessibility Checker: WCAG & ADA","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://web-audit-tools.github.io/ada-wcag-accessibility-checker/","installUrl":"https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje","downloadUrl":"https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Instant visual WCAG 2.1/2.2 AA, ADA & EAA 2025 accessibility audits in Chrome","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"5"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does EAA 2025 align with WCAG 2.2 AA?","acceptedAnswer":{"@type":"Answer","text":"EN 301 549 maps closely to WCAG AA principles; fixing WCAG 2.2 AA issues addresses the core web requirements."}},{"@type":"Question","name":"Do overlay widgets satisfy EAA?","acceptedAnswer":{"@type":"Answer","text":"European regulators and accessibility advocates emphasize fixing real underlying code rather than relying solely on overlays."}},{"@type":"Question","name":"Is this legal advice?","acceptedAnswer":{"@type":"Answer","text":"No. Confirm obligations with EU legal counsel for your specific business size and sector."}},{"@type":"Question","name":"Can I audit Shopify or Webflow stores in Chrome?","acceptedAnswer":{"@type":"Answer","text":"Yes. Run visual on-page checks right inside your browser."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Does it check heading hierarchy?","acceptedAnswer":{"@type":"Answer","text":"Yes. Highlights missing or skipped H1 to H6 levels."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>European Accessibility Act (EAA 2025) Website Checklist</h1>
-        <p class="lead">Who must comply with EN 301 549 / WCAG 2.1 AA, enforcement risks, and fast audit steps.</p>
+        <p class="lead">Practical WCAG 2.2 AA checklist for EU e-commerce, SaaS, banking, and consumer websites aligning with the European Accessibility Act (EAA 2025).</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje?utm_source=github_pages&amp;utm_medium=pillar_hero&amp;utm_campaign=web-audit-tools__ada-wcag-accessibility-checker&amp;utm_content=guides-eaa-2025" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Pillar</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (5)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Pillar</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,39 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for Accessibility Checker in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>Applies to core digital services</h3><p>E-commerce checkouts, banking portals, ticketing, and consumer apps serving EU residents must support accessible interaction.</p></div>
+      <div class="well"><h3>Keyboard &amp; focus visibility</h3><p>Users must complete product search, cart, and checkout without a mouse.</p></div>
+      <div class="well"><h3>Forms, errors &amp; labels</h3><p>Explicit field labels, clear error messages, and readable contrast reduce abandonment for everyone.</p></div>
+      <div class="well"><h3>Real remediation beats overlays</h3><p>Publish an honest accessibility statement and fix real DOM defects across templates.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>EAA 2025 readiness checklist</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>Audit homepage, product/pricing pages, checkout, login, and support forms.</li>
+          <li>Fix contrast failures below 4.5:1 on buttons, badges, and microcopy.</li>
+          <li>Add meaningful alt text on product images and aria-labels on icon buttons.</li>
+          <li>Test full checkout flow using only Tab, Shift+Tab, Enter, and Escape.</li>
+          <li>Draft and maintain an accurate accessibility statement with a contact email.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install Accessibility Checker</h3><p>Add Accessibility Checker: WCAG &amp; ADA free from the <a href="https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje?utm_source=github_pages&amp;utm_medium=pillar_steps-inline&amp;utm_campaign=web-audit-tools__ada-wcag-accessibility-checker&amp;utm_content=guides-eaa-2025" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Run visual WCAG 2.1/2.2 AA, ADA, and EAA 2025 accessibility audits on any webpage in Chrome. Covers 55 WCAG success criteria, 48 CMS-by-industry checklists, HTML fixes, and a Python luminance contrast calculator.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Does EAA 2025 align with WCAG 2.2 AA?</h3><p>EN 301 549 maps closely to WCAG AA principles; fixing WCAG 2.2 AA issues addresses the core web requirements.</p></div>
+      <div class="faq-item"><h3>Do overlay widgets satisfy EAA?</h3><p>European regulators and accessibility advocates emphasize fixing real underlying code rather than relying solely on overlays.</p></div>
+      <div class="faq-item"><h3>Is this legal advice?</h3><p>No. Confirm obligations with EU legal counsel for your specific business size and sector.</p></div>
+      <div class="faq-item"><h3>Can I audit Shopify or Webflow stores in Chrome?</h3><p>Yes. Run visual on-page checks right inside your browser.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Does it check heading hierarchy?</h3><p>Yes. Highlights missing or skipped H1 to H6 levels.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../wcag-rules/1-1-1-non-text-content/"><span class="dir-name">WCAG 1.1.1 Non-text Content</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../wcag-rules/1-2-1-audio-only-and-video-only/"><span class="dir-name">WCAG 1.2.1 Audio-only and Video-only</span><span class="dir-meta"></span></a>

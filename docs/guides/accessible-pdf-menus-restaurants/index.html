@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Make Restaurant Menus ADA Compliant (HTML vs PDF)</title>
-  <meta name="description" content="Replace inaccessible scanned PDF menus with clean HTML menus that pass WCAG 2.2 AA." />
+  <meta name="description" content="Fix restaurant websites that hide menus inside unreadable image PDFs so blind, low-vision, and mobile diners can browse dishes cleanly." />
   <link rel="canonical" href="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/guides/accessible-pdf-menus-restaurants/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Make Restaurant Menus ADA Compliant (HTML vs PDF)" />
-  <meta property="og:description" content="Replace inaccessible scanned PDF menus with clean HTML menus that pass WCAG 2.2 AA." />
+  <meta property="og:description" content="Fix restaurant websites that hide menus inside unreadable image PDFs so blind, low-vision, and mobile diners can browse dishes cleanly." />
   <meta property="og:url" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/guides/accessible-pdf-menus-restaurants/" />
   <meta property="og:image" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Accessibility Checker: WCAG & ADA","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://web-audit-tools.github.io/ada-wcag-accessibility-checker/","installUrl":"https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje","downloadUrl":"https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Instant visual WCAG 2.1/2.2 AA, ADA & EAA 2025 accessibility audits in Chrome","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"5"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why are scanned PDF menus inaccessible?","acceptedAnswer":{"@type":"Answer","text":"Image-only PDFs expose zero selectable text to screen readers, search engines, and mobile zoom."}},{"@type":"Question","name":"Are HTML menus better for SEO too?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dish names, prices, and dietary tags become crawlable by search engines."}},{"@type":"Question","name":"What contrast ratio should menu text hit?","acceptedAnswer":{"@type":"Answer","text":"Aim for at least 4.5:1 for normal text and 3:1 for large headings."}},{"@type":"Question","name":"Can I audit restaurant pages inside Chrome?","acceptedAnswer":{"@type":"Answer","text":"Yes. Inspect contrast, alt text, and heading structure in one click."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Does it check reservation forms?","acceptedAnswer":{"@type":"Answer","text":"Yes. Spot unlabeled inputs and focus issues directly on page."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>Why Restaurant PDF Menus Trigger ADA Complaints</h1>
-        <p class="lead">Replace inaccessible scanned PDF menus with clean HTML menus that pass WCAG 2.2 AA.</p>
+        <p class="lead">Fix restaurant websites that hide menus inside unreadable image PDFs so blind, low-vision, and mobile diners can browse dishes cleanly.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=web-audit-tools__ada-wcag-accessibility-checker&amp;utm_content=guides-accessible-pdf-menus-restaurants" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (5)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,39 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for Accessibility Checker in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>HTML menus beat PDFs</h3><p>Real responsive HTML headings, lists, and prices work natively with screen readers, mobile zoom, and browser translation.</p></div>
+      <div class="well"><h3>Check PDF tags if PDF is required</h3><p>If keeping a downloadable PDF menu, ensure selectable text, logical reading order, and proper headings.</p></div>
+      <div class="well"><h3>Watch contrast on dark photos</h3><p>Text laid over textured food photography often fails WCAG 4.5:1 contrast ratios.</p></div>
+      <div class="well"><h3>Include clear allergen text</h3><p>Avoid icon-only allergen symbols without matching text labels or alt attributes.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>Accessible restaurant menu checklist</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>Publish a live HTML menu page alongside any printable PDF.</li>
+          <li>Verify food/drink text meets at least 4.5:1 color contrast.</li>
+          <li>Add descriptive text labels for vegan, gluten-free, and nut icons.</li>
+          <li>Confirm menu buttons and reservation widgets work with keyboard Tab only.</li>
+          <li>Test zoom at 200% inside Chrome.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install Accessibility Checker</h3><p>Add Accessibility Checker: WCAG &amp; ADA free from the <a href="https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=web-audit-tools__ada-wcag-accessibility-checker&amp;utm_content=guides-accessible-pdf-menus-restaurants" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Run visual WCAG 2.1/2.2 AA, ADA, and EAA 2025 accessibility audits on any webpage in Chrome. Covers 55 WCAG success criteria, 48 CMS-by-industry checklists, HTML fixes, and a Python luminance contrast calculator.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Why are scanned PDF menus inaccessible?</h3><p>Image-only PDFs expose zero selectable text to screen readers, search engines, and mobile zoom.</p></div>
+      <div class="faq-item"><h3>Are HTML menus better for SEO too?</h3><p>Yes. Dish names, prices, and dietary tags become crawlable by search engines.</p></div>
+      <div class="faq-item"><h3>What contrast ratio should menu text hit?</h3><p>Aim for at least 4.5:1 for normal text and 3:1 for large headings.</p></div>
+      <div class="faq-item"><h3>Can I audit restaurant pages inside Chrome?</h3><p>Yes. Inspect contrast, alt text, and heading structure in one click.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Does it check reservation forms?</h3><p>Yes. Spot unlabeled inputs and focus issues directly on page.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../wcag-rules/1-1-1-non-text-content/"><span class="dir-name">WCAG 1.1.1 Non-text Content</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../wcag-rules/1-2-1-audio-only-and-video-only/"><span class="dir-name">WCAG 1.2.1 Audio-only and Video-only</span><span class="dir-meta"></span></a>
