@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Accessibility Overlays vs Code-Level WCAG Audits</title>
-  <meta name="description" content="Why regulators and courts require real semantic fixes instead of quick overlay widgets." />
+  <meta name="description" content="Compare third-party accessibility overlay widgets against fixing real HTML semantics, color contrast, focus states, and form labels." />
   <link rel="canonical" href="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/guides/overlays-vs-real-compliance/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Accessibility Overlays vs Code-Level WCAG Audits" />
-  <meta property="og:description" content="Why regulators and courts require real semantic fixes instead of quick overlay widgets." />
+  <meta property="og:description" content="Compare third-party accessibility overlay widgets against fixing real HTML semantics, color contrast, focus states, and form labels." />
   <meta property="og:url" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/guides/overlays-vs-real-compliance/" />
   <meta property="og:image" content="https://web-audit-tools.github.io/ada-wcag-accessibility-checker/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Accessibility Checker: WCAG & ADA","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://web-audit-tools.github.io/ada-wcag-accessibility-checker/","installUrl":"https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje","downloadUrl":"https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Instant visual WCAG 2.1/2.2 AA, ADA & EAA 2025 accessibility audits in Chrome","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"5"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do accessibility overlays guarantee ADA or EAA compliance?","acceptedAnswer":{"@type":"Answer","text":"No. Accessibility specialists consistently advise fixing actual source HTML, CSS, and ARIA defects."}},{"@type":"Question","name":"Are real code fixes cheaper long-term?","acceptedAnswer":{"@type":"Answer","text":"Yes. Fixing shared templates eliminates recurring per-domain widget fees."}},{"@type":"Question","name":"Do overlays slow down page load?","acceptedAnswer":{"@type":"Answer","text":"Additional third-party scripts often add layout shift and JS overhead."}},{"@type":"Question","name":"How should we start real remediation?","acceptedAnswer":{"@type":"Answer","text":"Run ADA/WCAG Checker on your homepage and top template, then fix contrast, alt text, and labels first."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Does it work on any CMS?","acceptedAnswer":{"@type":"Answer","text":"Yes. Shopify, Webflow, WordPress, React, Next.js, and static sites."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>Why Accessibility Overlays Don&#x27;t Prevent ADA Lawsuits</h1>
-        <p class="lead">Why regulators and courts require real semantic fixes instead of quick overlay widgets.</p>
+        <p class="lead">Compare third-party accessibility overlay widgets against fixing real HTML semantics, color contrast, focus states, and form labels.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=web-audit-tools__ada-wcag-accessibility-checker&amp;utm_content=guides-overlays-vs-real-compliance" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (5)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,39 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for Accessibility Checker in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>What overlays actually do</h3><p>Inject a floating toolbar offering font scaling or color toggles while leaving broken underlying HTML untouched.</p></div>
+      <div class="well"><h3>What overlays cannot fix</h3><p>Missing meaningful alt text, broken heading hierarchy, unlabeled checkout forms, and keyboard traps inside custom components.</p></div>
+      <div class="well"><h3>Why real fixes last longer</h3><p>Fixing your shared header, button, and form templates once protects every page automatically with zero recurring widget fees.</p></div>
+      <div class="well"><h3>Performance &amp; privacy</h3><p>Skipping third-party overlay scripts keeps Core Web Vitals faster and reduces external JS dependencies.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>Real remediation checklist</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>Audit your top shared templates (header, nav, cards, forms, footer).</li>
+          <li>Fix color contrast tokens once inside your global CSS variables.</li>
+          <li>Replace clickable &lt;div&gt;/&lt;span&gt; controls with native &lt;button&gt; and &lt;a&gt; tags.</li>
+          <li>Add real alt text and explicit &lt;label&gt; tags inside CMS fields.</li>
+          <li>Run automated Chrome checks plus a 5-minute manual keyboard test.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install Accessibility Checker</h3><p>Add Accessibility Checker: WCAG &amp; ADA free from the <a href="https://chromewebstore.google.com/detail/bombajblkneikllioajimdejbalabaje?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=web-audit-tools__ada-wcag-accessibility-checker&amp;utm_content=guides-overlays-vs-real-compliance" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Run visual WCAG 2.1/2.2 AA, ADA, and EAA 2025 accessibility audits on any webpage in Chrome. Covers 55 WCAG success criteria, 48 CMS-by-industry checklists, HTML fixes, and a Python luminance contrast calculator.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Do accessibility overlays guarantee ADA or EAA compliance?</h3><p>No. Accessibility specialists consistently advise fixing actual source HTML, CSS, and ARIA defects.</p></div>
+      <div class="faq-item"><h3>Are real code fixes cheaper long-term?</h3><p>Yes. Fixing shared templates eliminates recurring per-domain widget fees.</p></div>
+      <div class="faq-item"><h3>Do overlays slow down page load?</h3><p>Additional third-party scripts often add layout shift and JS overhead.</p></div>
+      <div class="faq-item"><h3>How should we start real remediation?</h3><p>Run ADA/WCAG Checker on your homepage and top template, then fix contrast, alt text, and labels first.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Does it work on any CMS?</h3><p>Yes. Shopify, Webflow, WordPress, React, Next.js, and static sites.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../wcag-rules/1-1-1-non-text-content/"><span class="dir-name">WCAG 1.1.1 Non-text Content</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../wcag-rules/1-2-1-audio-only-and-video-only/"><span class="dir-name">WCAG 1.2.1 Audio-only and Video-only</span><span class="dir-meta"></span></a>
